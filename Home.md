@@ -40,8 +40,10 @@ We now have the directories and files necessary for a minimal JavaScript project
 **4. Create a Hello World**
 
 **5. Enable Static Analysis With JSHint**
-***5.1 Add in browser, browserify and devel keys***
-***5.2 Invoke using an NPM run script***
+
+   * ***5.1: Add in browser, browserify and devel keys***
+
+   * ***5.2: Invoke using an NPM run script***
 
 **6. Enable Unit Testing with Jasmine, Sinon, and Karma**
 
